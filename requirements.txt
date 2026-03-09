@@ -1,0 +1,26 @@
+# Backend dependencies
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.0
+
+# AI/Claude integration
+anthropic>=0.18.0
+
+# OpenAI for embeddings
+openai>=1.0.0
+
+# Vector similarity (for pgvector queries)
+numpy>=1.24.0
+
+# PostgreSQL text search (for similarity function)
+# Note: pg_trgm extension required in database
+pgvector==0.2.5
+neo4j==5.18.0

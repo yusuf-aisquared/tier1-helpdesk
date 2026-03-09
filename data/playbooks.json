@@ -1,0 +1,502 @@
+[
+    {
+        "title": "Troubleshooting DA Form 1059 Approvals in DTMS",
+        "content": "If a DA Form 1059 is stuck in 'Pending Approval' in DTMS despite verbal approval, check the Approval Routing History. If the Commander node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-1059-approvals-in-dtms"
+    },
+    {
+        "title": "Generating Transitions Strength Reports in DS Logon",
+        "content": "To generate accurate strength rosters, the Approval Authority should run the Pre-Defined Query (PDQ) for Transitions in DS Logon. Ensure that any pending DA Form 4856 actions are factored into your offline calculations, as the PDQ only pulls 'Applied' statuses.",
+        "link": "https://ipps-a.army.mil/job-aids/generating-transitions-strength-reports-in-ds-logon"
+    },
+    {
+        "title": "ATRRS Interface with iPERMS",
+        "content": "Documents generated via DD Form 2058 in ATRRS are designed to automatically push to iPERMS. If the batch push fails, the Approval Authority must download the generated PDF and manually upload it via the Web Upload portal.",
+        "link": "https://ipps-a.army.mil/job-aids/atrrs-interface-with-iperms"
+    },
+    {
+        "title": "Role Provisioning for Rater in DTMS",
+        "content": "When granting elevated access to a Rater within DTMS, ensure the subcategories map correctly to the UIC hierarchy. Have the user clear their browser cache before attempting their first login. Escalate to Tier 2 if 'Unauthorized' persists.",
+        "link": "https://ipps-a.army.mil/job-aids/role-provisioning-for-rater-in-dtms"
+    },
+    {
+        "title": "Reassigning Stuck DD Form 93 Workflows in iPERMS",
+        "content": "If a Commander separates or PCSs while a DD Form 93 is in their queue, the item will become orphaned in iPERMS. The S1 Pool administrator must use the 'Reassign Work' tool to pull the item back and route it to an active user.",
+        "link": "https://ipps-a.army.mil/job-aids/reassigning-stuck-dd-form-93-workflows-in-iperms"
+    },
+    {
+        "title": "Mass Approval Capabilities for Commander in DS Logon",
+        "content": "The Commander can utilize the Mass Actions dashboard within DS Logon to approve multiple records simultaneously. This is only authorized for routine updates. Ensure no DA Form 3349 attachments are missing before clicking 'Approve All'.",
+        "link": "https://ipps-a.army.mil/job-aids/mass-approval-capabilities-for-commander-in-ds-logon"
+    },
+    {
+        "title": "Mass Approval Capabilities for Unit Admin in ATRRS",
+        "content": "The Unit Admin can utilize the Mass Actions dashboard within ATRRS to approve multiple records simultaneously. This is only authorized for routine updates. Ensure no DD Form 2058 attachments are missing before clicking 'Approve All'.",
+        "link": "https://ipps-a.army.mil/job-aids/mass-approval-capabilities-for-unit-admin-in-atrrs"
+    },
+    {
+        "title": "Submitting DA Form 4187 for Off-Cycle Processing in Transitions Module",
+        "content": "Off-cycle processing for DA Form 4187 requires an override in Transitions Module. The Senior Rater must initiate an Exception to Policy (ETP) request. Once the ETP is digitally signed, attach it as a PDF and bypass the standard validation checks.",
+        "link": "https://ipps-a.army.mil/job-aids/submitting-da-form-4187-for-off-cycle-processing-in-transitions-module"
+    },
+    {
+        "title": "ATRRS Dependency on DTMS Data",
+        "content": "ATRRS heavily relies on data pushed from DTMS. If training data required for DD Form 93 is missing, the Commander cannot manually override it in IPPS-A. The soldier must have the training room update DTMS, and wait 48 hours for the sync.",
+        "link": "https://ipps-a.army.mil/job-aids/atrrs-dependency-on-dtms-data"
+    },
+    {
+        "title": "Generating Retirement Strength Reports in ATRRS",
+        "content": "To generate accurate strength rosters, the Approval Authority should run the Pre-Defined Query (PDQ) for Retirement in ATRRS. Ensure that any pending DD Form 214 actions are factored into your offline calculations, as the PDQ only pulls 'Applied' statuses.",
+        "link": "https://ipps-a.army.mil/job-aids/generating-retirement-strength-reports-in-atrrs"
+    },
+    {
+        "title": "Resolving DA Form 31 Validation Errors in DTMS",
+        "content": "When a DA Form 31 throws a hard stop validation error in DTMS, the Member must ensure all mandatory fields (marked with an asterisk) are populated. Specifically, check that effective dates do not precede the member's entry date.",
+        "link": "https://ipps-a.army.mil/job-aids/resolving-da-form-31-validation-errors-in-dtms"
+    },
+    {
+        "title": "DD Form 214 Processing in DTMS",
+        "content": "To process a DD Form 214 in DTMS, navigate to the Transitions module. Ensure all prerequisites are met. The Unit Admin must verify the documentation before routing to the approval chain. If the worksheet is locked, revoke the signature, unlock the form, make the necessary edits, and route it back.",
+        "link": "https://ipps-a.army.mil/job-aids/dd-form-214-processing-in-dtms"
+    },
+    {
+        "title": "Troubleshooting DA Form 3349 Approvals in DS Logon",
+        "content": "If a DA Form 3349 is stuck in 'Pending Approval' in DS Logon despite verbal approval, check the Approval Routing History. If the Transitions Clerk node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-3349-approvals-in-ds-logon"
+    },
+    {
+        "title": "Troubleshooting DD Form 4 Approvals in myPay",
+        "content": "If a DD Form 4 is stuck in 'Pending Approval' in myPay despite verbal approval, check the Approval Routing History. If the Senior Rater node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-dd-form-4-approvals-in-mypay"
+    },
+    {
+        "title": "Troubleshooting DA Form 31 Approvals in DS Logon",
+        "content": "If a DA Form 31 is stuck in 'Pending Approval' in DS Logon despite verbal approval, check the Approval Routing History. If the Member node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-31-approvals-in-ds-logon"
+    },
+    {
+        "title": "DD Form 1561 Processing in iPERMS",
+        "content": "To process a DD Form 1561 in iPERMS, navigate to the Promotions module. Ensure all prerequisites are met. The Member must verify the documentation before routing to the approval chain. If the worksheet is locked, revoke the signature, unlock the form, make the necessary edits, and route it back.",
+        "link": "https://ipps-a.army.mil/job-aids/dd-form-1561-processing-in-iperms"
+    },
+    {
+        "title": "Routing NGB Form 22 Across Major Commands in myPay",
+        "content": "If a NGB Form 22 needs to route to a Member in a different Major Command within myPay, standard UIC routing will fail. You must use the 'Search by EmplID' function to explicitly add the external approver to the workflow chain.",
+        "link": "https://ipps-a.army.mil/job-aids/routing-ngb-form-22-across-major-commands-in-mypay"
+    },
+    {
+        "title": "IPPS-A Portal Data Sync and Correction",
+        "content": "If a member's record in IPPS-A Portal is incorrect due to a legacy system sync issue, the Rater must submit an Admin Correction PAR. Attach the legacy records or manual calculations as supporting documentation. Allow 48 to 72 hours for the integration batch job to run.",
+        "link": "https://ipps-a.army.mil/job-aids/ipps-a-portal-data-sync-and-correction"
+    },
+    {
+        "title": "Reassigning Stuck DA Form 4187 Workflows in ATRRS",
+        "content": "If a S1 Pool separates or PCSs while a DA Form 4187 is in their queue, the item will become orphaned in ATRRS. The S1 Pool administrator must use the 'Reassign Work' tool to pull the item back and route it to an active user.",
+        "link": "https://ipps-a.army.mil/job-aids/reassigning-stuck-da-form-4187-workflows-in-atrrs"
+    },
+    {
+        "title": "Submitting DD Form 2058 for Off-Cycle Processing in Transitions Module",
+        "content": "Off-cycle processing for DD Form 2058 requires an override in Transitions Module. The Member must initiate an Exception to Policy (ETP) request. Once the ETP is digitally signed, attach it as a PDF and bypass the standard validation checks.",
+        "link": "https://ipps-a.army.mil/job-aids/submitting-dd-form-2058-for-off-cycle-processing-in-transitions-module"
+    },
+    {
+        "title": "Troubleshooting DD Form 1561 Approvals in iPERMS",
+        "content": "If a DD Form 1561 is stuck in 'Pending Approval' in iPERMS despite verbal approval, check the Approval Routing History. If the Transitions Clerk node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-dd-form-1561-approvals-in-iperms"
+    },
+    {
+        "title": "Reversing a Finalized NGB Form 22 in Transitions Module",
+        "content": "Once a NGB Form 22 reaches 'Applied' status in Transitions Module, it cannot be deleted. The Rater must submit a Revocation PAR to nullify the transaction. The revocation will reverse the financial or personnel impacts on the next system cycle.",
+        "link": "https://ipps-a.army.mil/job-aids/reversing-a-finalized-ngb-form-22-in-transitions-module"
+    },
+    {
+        "title": "iPERMS Interface with iPERMS",
+        "content": "Documents generated via DD Form 1561 in iPERMS are designed to automatically push to iPERMS. If the batch push fails, the Approval Authority must download the generated PDF and manually upload it via the Web Upload portal.",
+        "link": "https://ipps-a.army.mil/job-aids/iperms-interface-with-iperms"
+    },
+    {
+        "title": "Routing DD Form 93 Across Major Commands in myPay",
+        "content": "If a DD Form 93 needs to route to a Member in a different Major Command within myPay, standard UIC routing will fail. You must use the 'Search by EmplID' function to explicitly add the external approver to the workflow chain.",
+        "link": "https://ipps-a.army.mil/job-aids/routing-dd-form-93-across-major-commands-in-mypay"
+    },
+    {
+        "title": "Troubleshooting DA Form 1059 Approvals in ATRRS",
+        "content": "If a DA Form 1059 is stuck in 'Pending Approval' in ATRRS despite verbal approval, check the Approval Routing History. If the Transitions Clerk node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-1059-approvals-in-atrrs"
+    },
+    {
+        "title": "Updating Duty Status via DD Form 93 in IPPS-A Portal",
+        "content": "Processing a DD Form 93 will automatically change the member's duty status in IPPS-A Portal. The Approval Authority must verify the effective date to prevent accidental AWOL status generation or erroneous pay deductions.",
+        "link": "https://ipps-a.army.mil/job-aids/updating-duty-status-via-dd-form-93-in-ipps-a-portal"
+    },
+    {
+        "title": "Transitions Module Data Sync and Correction",
+        "content": "If a member's record in Transitions Module is incorrect due to a legacy system sync issue, the Senior Rater must submit an Admin Correction PAR. Attach the legacy records or manual calculations as supporting documentation. Allow 48 to 72 hours for the integration batch job to run.",
+        "link": "https://ipps-a.army.mil/job-aids/transitions-module-data-sync-and-correction"
+    },
+    {
+        "title": "Troubleshooting DA Form 1059 Approvals in Transitions Module",
+        "content": "If a DA Form 1059 is stuck in 'Pending Approval' in Transitions Module despite verbal approval, check the Approval Routing History. If the Unit Admin node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-1059-approvals-in-transitions-module"
+    },
+    {
+        "title": "Handling DA Form 4187 Attachment Size Limits in IPPS-A Portal",
+        "content": "When attaching supporting documents to a DA Form 4187 in IPPS-A Portal, ensure the total file size does not exceed 5MB. If the file is too large, the Member must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-da-form-4187-attachment-size-limits-in-ipps-a-portal"
+    },
+    {
+        "title": "Delegation of Authority in IPPS-A Portal",
+        "content": "If the primary Unit Admin is on leave, they must set up a delegation proxy in IPPS-A Portal. The proxy will receive all DD Form 1561 routing notifications. Note: Delegation does not transfer sub-permissions, only routing visibility.",
+        "link": "https://ipps-a.army.mil/job-aids/delegation-of-authority-in-ipps-a-portal"
+    },
+    {
+        "title": "Troubleshooting DA Form 638 Approvals in iPERMS",
+        "content": "If a DA Form 638 is stuck in 'Pending Approval' in iPERMS despite verbal approval, check the Approval Routing History. If the HR Professional node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-638-approvals-in-iperms"
+    },
+    {
+        "title": "Submitting DD Form 2058 for Off-Cycle Processing in ATRRS",
+        "content": "Off-cycle processing for DD Form 2058 requires an override in ATRRS. The Member must initiate an Exception to Policy (ETP) request. Once the ETP is digitally signed, attach it as a PDF and bypass the standard validation checks.",
+        "link": "https://ipps-a.army.mil/job-aids/submitting-dd-form-2058-for-off-cycle-processing-in-atrrs"
+    },
+    {
+        "title": "Handling NGB Form 22 Attachment Size Limits in iPERMS",
+        "content": "When attaching supporting documents to a NGB Form 22 in iPERMS, ensure the total file size does not exceed 5MB. If the file is too large, the Commander must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-ngb-form-22-attachment-size-limits-in-iperms"
+    },
+    {
+        "title": "myPay Audit Log Review",
+        "content": "To investigate unauthorized changes within myPay, the Senior Rater should pull the Transaction History Report. Filter the report by EmplID and date range. Any changes made outside of authorized IP ranges will be flagged for review.",
+        "link": "https://ipps-a.army.mil/job-aids/mypay-audit-log-review"
+    },
+    {
+        "title": "DD Form 93 Processing in Transitions Module",
+        "content": "To process a DD Form 93 in Transitions Module, navigate to the Transitions module. Ensure all prerequisites are met. The Security Admin must verify the documentation before routing to the approval chain. If the worksheet is locked, revoke the signature, unlock the form, make the necessary edits, and route it back.",
+        "link": "https://ipps-a.army.mil/job-aids/dd-form-93-processing-in-transitions-module"
+    },
+    {
+        "title": "Handling DD Form 4 Attachment Size Limits in iPERMS",
+        "content": "When attaching supporting documents to a DD Form 4 in iPERMS, ensure the total file size does not exceed 5MB. If the file is too large, the HR Professional must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-dd-form-4-attachment-size-limits-in-iperms"
+    },
+    {
+        "title": "DTMS Dependency on DTMS Data",
+        "content": "DTMS heavily relies on data pushed from DTMS. If training data required for DD Form 1561 is missing, the Commander cannot manually override it in IPPS-A. The soldier must have the training room update DTMS, and wait 48 hours for the sync.",
+        "link": "https://ipps-a.army.mil/job-aids/dtms-dependency-on-dtms-data"
+    },
+    {
+        "title": "DTMS Audit Log Review",
+        "content": "To investigate unauthorized changes within DTMS, the S1 Pool should pull the Transaction History Report. Filter the report by EmplID and date range. Any changes made outside of authorized IP ranges will be flagged for review.",
+        "link": "https://ipps-a.army.mil/job-aids/dtms-audit-log-review"
+    },
+    {
+        "title": "Reassigning Stuck DD Form 214 Workflows in iPERMS",
+        "content": "If a Member separates or PCSs while a DD Form 214 is in their queue, the item will become orphaned in iPERMS. The S1 Pool administrator must use the 'Reassign Work' tool to pull the item back and route it to an active user.",
+        "link": "https://ipps-a.army.mil/job-aids/reassigning-stuck-dd-form-214-workflows-in-iperms"
+    },
+    {
+        "title": "Delegation of Authority in DTMS",
+        "content": "If the primary Unit Admin is on leave, they must set up a delegation proxy in DTMS. The proxy will receive all DD Form 1561 routing notifications. Note: Delegation does not transfer sub-permissions, only routing visibility.",
+        "link": "https://ipps-a.army.mil/job-aids/delegation-of-authority-in-dtms"
+    },
+    {
+        "title": "Emergency Escalation for myPay",
+        "content": "In the event of a critical system failure preventing the processing of DA Form 3349 in myPay, the HR Professional should initiate the downtime manual procedure. Submit a priority ticket to the AESD and process the action via paper copy until the system is restored.",
+        "link": "https://ipps-a.army.mil/job-aids/emergency-escalation-for-mypay"
+    },
+    {
+        "title": "Transitions Module Audit Log Review",
+        "content": "To investigate unauthorized changes within Transitions Module, the Rater should pull the Transaction History Report. Filter the report by EmplID and date range. Any changes made outside of authorized IP ranges will be flagged for review.",
+        "link": "https://ipps-a.army.mil/job-aids/transitions-module-audit-log-review"
+    },
+    {
+        "title": "Role Provisioning for HR Professional in iPERMS",
+        "content": "When granting elevated access to a HR Professional within iPERMS, ensure the subcategories map correctly to the UIC hierarchy. Have the user clear their browser cache before attempting their first login. Escalate to Tier 2 if 'Unauthorized' persists.",
+        "link": "https://ipps-a.army.mil/job-aids/role-provisioning-for-hr-professional-in-iperms"
+    },
+    {
+        "title": "Handling DA Form 3349 Attachment Size Limits in DS Logon",
+        "content": "When attaching supporting documents to a DA Form 3349 in DS Logon, ensure the total file size does not exceed 5MB. If the file is too large, the S1 Pool must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-da-form-3349-attachment-size-limits-in-ds-logon"
+    },
+    {
+        "title": "Correcting DA Form 1059 Effective Dates in DS Logon",
+        "content": "The effective date on a DA Form 1059 drives all downstream calculations in DS Logon. If the Senior Rater enters a future date by mistake, the transaction will sit in a 'Suspended' state until that date is reached.",
+        "link": "https://ipps-a.army.mil/job-aids/correcting-da-form-1059-effective-dates-in-ds-logon"
+    },
+    {
+        "title": "Restricted View Access for NGB Form 22 in ATRRS",
+        "content": "Due to PII/PHI regulations, access to view a completed NGB Form 22 in ATRRS is strictly limited. Only the member and the designated Security Admin with the 'Privacy' sub-role can open the document attachments.",
+        "link": "https://ipps-a.army.mil/job-aids/restricted-view-access-for-ngb-form-22-in-atrrs"
+    },
+    {
+        "title": "Restricted View Access for DA Form 1059 in DTMS",
+        "content": "Due to PII/PHI regulations, access to view a completed DA Form 1059 in DTMS is strictly limited. Only the member and the designated Transitions Clerk with the 'Privacy' sub-role can open the document attachments.",
+        "link": "https://ipps-a.army.mil/job-aids/restricted-view-access-for-da-form-1059-in-dtms"
+    },
+    {
+        "title": "Resolving DA Form 31 Validation Errors in iPERMS",
+        "content": "When a DA Form 31 throws a hard stop validation error in iPERMS, the Approval Authority must ensure all mandatory fields (marked with an asterisk) are populated. Specifically, check that effective dates do not precede the member's entry date.",
+        "link": "https://ipps-a.army.mil/job-aids/resolving-da-form-31-validation-errors-in-iperms"
+    },
+    {
+        "title": "Reversing a Finalized DA Form 638 in Transitions Module",
+        "content": "Once a DA Form 638 reaches 'Applied' status in Transitions Module, it cannot be deleted. The S1 Pool must submit a Revocation PAR to nullify the transaction. The revocation will reverse the financial or personnel impacts on the next system cycle.",
+        "link": "https://ipps-a.army.mil/job-aids/reversing-a-finalized-da-form-638-in-transitions-module"
+    },
+    {
+        "title": "myPay Data Sync and Correction",
+        "content": "If a member's record in myPay is incorrect due to a legacy system sync issue, the Senior Rater must submit an Admin Correction PAR. Attach the legacy records or manual calculations as supporting documentation. Allow 48 to 72 hours for the integration batch job to run.",
+        "link": "https://ipps-a.army.mil/job-aids/mypay-data-sync-and-correction"
+    },
+    {
+        "title": "Restricted View Access for DD Form 4 in DTMS",
+        "content": "Due to PII/PHI regulations, access to view a completed DD Form 4 in DTMS is strictly limited. Only the member and the designated Unit Admin with the 'Privacy' sub-role can open the document attachments.",
+        "link": "https://ipps-a.army.mil/job-aids/restricted-view-access-for-dd-form-4-in-dtms"
+    },
+    {
+        "title": "Troubleshooting DA Form 1059 Approvals in myPay",
+        "content": "If a DA Form 1059 is stuck in 'Pending Approval' in myPay despite verbal approval, check the Approval Routing History. If the Approval Authority node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-1059-approvals-in-mypay"
+    },
+    {
+        "title": "Handling NGB Form 22 Attachment Size Limits in ATRRS",
+        "content": "When attaching supporting documents to a NGB Form 22 in ATRRS, ensure the total file size does not exceed 5MB. If the file is too large, the S1 Pool must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-ngb-form-22-attachment-size-limits-in-atrrs"
+    },
+    {
+        "title": "Restricted View Access for DD Form 93 in iPERMS",
+        "content": "Due to PII/PHI regulations, access to view a completed DD Form 93 in iPERMS is strictly limited. Only the member and the designated S1 Pool with the 'Privacy' sub-role can open the document attachments.",
+        "link": "https://ipps-a.army.mil/job-aids/restricted-view-access-for-dd-form-93-in-iperms"
+    },
+    {
+        "title": "Submitting DA Form 4856 for Off-Cycle Processing in DS Logon",
+        "content": "Off-cycle processing for DA Form 4856 requires an override in DS Logon. The Transitions Clerk must initiate an Exception to Policy (ETP) request. Once the ETP is digitally signed, attach it as a PDF and bypass the standard validation checks.",
+        "link": "https://ipps-a.army.mil/job-aids/submitting-da-form-4856-for-off-cycle-processing-in-ds-logon"
+    },
+    {
+        "title": "Troubleshooting DD Form 4 Approvals in ATRRS",
+        "content": "If a DD Form 4 is stuck in 'Pending Approval' in ATRRS despite verbal approval, check the Approval Routing History. If the Commander node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-dd-form-4-approvals-in-atrrs"
+    },
+    {
+        "title": "Reversing a Finalized DD Form 4 in myPay",
+        "content": "Once a DD Form 4 reaches 'Applied' status in myPay, it cannot be deleted. The Security Admin must submit a Revocation PAR to nullify the transaction. The revocation will reverse the financial or personnel impacts on the next system cycle.",
+        "link": "https://ipps-a.army.mil/job-aids/reversing-a-finalized-dd-form-4-in-mypay"
+    },
+    {
+        "title": "DD Form 2058 Processing in DTMS",
+        "content": "To process a DD Form 2058 in DTMS, navigate to the Disciplinary module. Ensure all prerequisites are met. The Approval Authority must verify the documentation before routing to the approval chain. If the worksheet is locked, revoke the signature, unlock the form, make the necessary edits, and route it back.",
+        "link": "https://ipps-a.army.mil/job-aids/dd-form-2058-processing-in-dtms"
+    },
+    {
+        "title": "myPay Interface with iPERMS",
+        "content": "Documents generated via DD Form 1561 in myPay are designed to automatically push to iPERMS. If the batch push fails, the S1 Pool must download the generated PDF and manually upload it via the Web Upload portal.",
+        "link": "https://ipps-a.army.mil/job-aids/mypay-interface-with-iperms"
+    },
+    {
+        "title": "Role Provisioning for Transitions Clerk in IPPS-A Portal",
+        "content": "When granting elevated access to a Transitions Clerk within IPPS-A Portal, ensure the subcategories map correctly to the UIC hierarchy. Have the user clear their browser cache before attempting their first login. Escalate to Tier 2 if 'Unauthorized' persists.",
+        "link": "https://ipps-a.army.mil/job-aids/role-provisioning-for-transitions-clerk-in-ipps-a-portal"
+    },
+    {
+        "title": "Delegation of Authority in DS Logon",
+        "content": "If the primary Senior Rater is on leave, they must set up a delegation proxy in DS Logon. The proxy will receive all DD Form 1561 routing notifications. Note: Delegation does not transfer sub-permissions, only routing visibility.",
+        "link": "https://ipps-a.army.mil/job-aids/delegation-of-authority-in-ds-logon"
+    },
+    {
+        "title": "Transitions Module Interface with iPERMS",
+        "content": "Documents generated via NGB Form 22 in Transitions Module are designed to automatically push to iPERMS. If the batch push fails, the Security Admin must download the generated PDF and manually upload it via the Web Upload portal.",
+        "link": "https://ipps-a.army.mil/job-aids/transitions-module-interface-with-iperms"
+    },
+    {
+        "title": "Submitting DA Form 4856 for Off-Cycle Processing in iPERMS",
+        "content": "Off-cycle processing for DA Form 4856 requires an override in iPERMS. The HR Professional must initiate an Exception to Policy (ETP) request. Once the ETP is digitally signed, attach it as a PDF and bypass the standard validation checks.",
+        "link": "https://ipps-a.army.mil/job-aids/submitting-da-form-4856-for-off-cycle-processing-in-iperms"
+    },
+    {
+        "title": "Reassigning Stuck DD Form 4 Workflows in iPERMS",
+        "content": "If a HR Professional separates or PCSs while a DD Form 4 is in their queue, the item will become orphaned in iPERMS. The S1 Pool administrator must use the 'Reassign Work' tool to pull the item back and route it to an active user.",
+        "link": "https://ipps-a.army.mil/job-aids/reassigning-stuck-dd-form-4-workflows-in-iperms"
+    },
+    {
+        "title": "Routing DA Form 4187 Across Major Commands in IPPS-A Portal",
+        "content": "If a DA Form 4187 needs to route to a Security Admin in a different Major Command within IPPS-A Portal, standard UIC routing will fail. You must use the 'Search by EmplID' function to explicitly add the external approver to the workflow chain.",
+        "link": "https://ipps-a.army.mil/job-aids/routing-da-form-4187-across-major-commands-in-ipps-a-portal"
+    },
+    {
+        "title": "Submitting DD Form 4 for Off-Cycle Processing in ATRRS",
+        "content": "Off-cycle processing for DD Form 4 requires an override in ATRRS. The Security Admin must initiate an Exception to Policy (ETP) request. Once the ETP is digitally signed, attach it as a PDF and bypass the standard validation checks.",
+        "link": "https://ipps-a.army.mil/job-aids/submitting-dd-form-4-for-off-cycle-processing-in-atrrs"
+    },
+    {
+        "title": "Troubleshooting NGB Form 22 Approvals in IPPS-A Portal",
+        "content": "If a NGB Form 22 is stuck in 'Pending Approval' in IPPS-A Portal despite verbal approval, check the Approval Routing History. If the Rater node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-ngb-form-22-approvals-in-ipps-a-portal"
+    },
+    {
+        "title": "Correcting DA Form 4856 Effective Dates in myPay",
+        "content": "The effective date on a DA Form 4856 drives all downstream calculations in myPay. If the S1 Pool enters a future date by mistake, the transaction will sit in a 'Suspended' state until that date is reached.",
+        "link": "https://ipps-a.army.mil/job-aids/correcting-da-form-4856-effective-dates-in-mypay"
+    },
+    {
+        "title": "DS Logon Dependency on DTMS Data",
+        "content": "DS Logon heavily relies on data pushed from DTMS. If training data required for DA Form 4187 is missing, the Rater cannot manually override it in IPPS-A. The soldier must have the training room update DTMS, and wait 48 hours for the sync.",
+        "link": "https://ipps-a.army.mil/job-aids/ds-logon-dependency-on-dtms-data"
+    },
+    {
+        "title": "Resolving DA Form 4856 Validation Errors in DTMS",
+        "content": "When a DA Form 4856 throws a hard stop validation error in DTMS, the S1 Pool must ensure all mandatory fields (marked with an asterisk) are populated. Specifically, check that effective dates do not precede the member's entry date.",
+        "link": "https://ipps-a.army.mil/job-aids/resolving-da-form-4856-validation-errors-in-dtms"
+    },
+    {
+        "title": "iPERMS Data Sync and Correction",
+        "content": "If a member's record in iPERMS is incorrect due to a legacy system sync issue, the Approval Authority must submit an Admin Correction PAR. Attach the legacy records or manual calculations as supporting documentation. Allow 48 to 72 hours for the integration batch job to run.",
+        "link": "https://ipps-a.army.mil/job-aids/iperms-data-sync-and-correction"
+    },
+    {
+        "title": "Routing DA Form 31 Across Major Commands in DS Logon",
+        "content": "If a DA Form 31 needs to route to a Approval Authority in a different Major Command within DS Logon, standard UIC routing will fail. You must use the 'Search by EmplID' function to explicitly add the external approver to the workflow chain.",
+        "link": "https://ipps-a.army.mil/job-aids/routing-da-form-31-across-major-commands-in-ds-logon"
+    },
+    {
+        "title": "Mass Approval Capabilities for Commander in myPay",
+        "content": "The Commander can utilize the Mass Actions dashboard within myPay to approve multiple records simultaneously. This is only authorized for routine updates. Ensure no NGB Form 22 attachments are missing before clicking 'Approve All'.",
+        "link": "https://ipps-a.army.mil/job-aids/mass-approval-capabilities-for-commander-in-mypay"
+    },
+    {
+        "title": "Correcting DD Form 2058 Effective Dates in IPPS-A Portal",
+        "content": "The effective date on a DD Form 2058 drives all downstream calculations in IPPS-A Portal. If the S1 Pool enters a future date by mistake, the transaction will sit in a 'Suspended' state until that date is reached.",
+        "link": "https://ipps-a.army.mil/job-aids/correcting-dd-form-2058-effective-dates-in-ipps-a-portal"
+    },
+    {
+        "title": "Submitting DA Form 3349 for Off-Cycle Processing in ATRRS",
+        "content": "Off-cycle processing for DA Form 3349 requires an override in ATRRS. The Rater must initiate an Exception to Policy (ETP) request. Once the ETP is digitally signed, attach it as a PDF and bypass the standard validation checks.",
+        "link": "https://ipps-a.army.mil/job-aids/submitting-da-form-3349-for-off-cycle-processing-in-atrrs"
+    },
+    {
+        "title": "Handling DD Form 93 Attachment Size Limits in Transitions Module",
+        "content": "When attaching supporting documents to a DD Form 93 in Transitions Module, ensure the total file size does not exceed 5MB. If the file is too large, the Commander must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-dd-form-93-attachment-size-limits-in-transitions-module"
+    },
+    {
+        "title": "Troubleshooting DA Form 4187 Approvals in IPPS-A Portal",
+        "content": "If a DA Form 4187 is stuck in 'Pending Approval' in IPPS-A Portal despite verbal approval, check the Approval Routing History. If the Transitions Clerk node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-da-form-4187-approvals-in-ipps-a-portal"
+    },
+    {
+        "title": "Updating Duty Status via NGB Form 22 in myPay",
+        "content": "Processing a NGB Form 22 will automatically change the member's duty status in myPay. The Security Admin must verify the effective date to prevent accidental AWOL status generation or erroneous pay deductions.",
+        "link": "https://ipps-a.army.mil/job-aids/updating-duty-status-via-ngb-form-22-in-mypay"
+    },
+    {
+        "title": "Correcting DA Form 638 Effective Dates in DTMS",
+        "content": "The effective date on a DA Form 638 drives all downstream calculations in DTMS. If the HR Professional enters a future date by mistake, the transaction will sit in a 'Suspended' state until that date is reached.",
+        "link": "https://ipps-a.army.mil/job-aids/correcting-da-form-638-effective-dates-in-dtms"
+    },
+    {
+        "title": "Correcting DD Form 2058 Effective Dates in ATRRS",
+        "content": "The effective date on a DD Form 2058 drives all downstream calculations in ATRRS. If the S1 Pool enters a future date by mistake, the transaction will sit in a 'Suspended' state until that date is reached.",
+        "link": "https://ipps-a.army.mil/job-aids/correcting-dd-form-2058-effective-dates-in-atrrs"
+    },
+    {
+        "title": "Correcting DD Form 214 Effective Dates in ATRRS",
+        "content": "The effective date on a DD Form 214 drives all downstream calculations in ATRRS. If the Member enters a future date by mistake, the transaction will sit in a 'Suspended' state until that date is reached.",
+        "link": "https://ipps-a.army.mil/job-aids/correcting-dd-form-214-effective-dates-in-atrrs"
+    },
+    {
+        "title": "Resolving DD Form 4 Validation Errors in DTMS",
+        "content": "When a DD Form 4 throws a hard stop validation error in DTMS, the Approval Authority must ensure all mandatory fields (marked with an asterisk) are populated. Specifically, check that effective dates do not precede the member's entry date.",
+        "link": "https://ipps-a.army.mil/job-aids/resolving-dd-form-4-validation-errors-in-dtms"
+    },
+    {
+        "title": "Handling DD Form 214 Attachment Size Limits in iPERMS",
+        "content": "When attaching supporting documents to a DD Form 214 in iPERMS, ensure the total file size does not exceed 5MB. If the file is too large, the Senior Rater must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-dd-form-214-attachment-size-limits-in-iperms"
+    },
+    {
+        "title": "Emergency Escalation for iPERMS",
+        "content": "In the event of a critical system failure preventing the processing of DD Form 4 in iPERMS, the Unit Admin should initiate the downtime manual procedure. Submit a priority ticket to the AESD and process the action via paper copy until the system is restored.",
+        "link": "https://ipps-a.army.mil/job-aids/emergency-escalation-for-iperms"
+    },
+    {
+        "title": "Troubleshooting DD Form 93 Approvals in myPay",
+        "content": "If a DD Form 93 is stuck in 'Pending Approval' in myPay despite verbal approval, check the Approval Routing History. If the Commander node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-dd-form-93-approvals-in-mypay"
+    },
+    {
+        "title": "DA Form 31 Processing in iPERMS",
+        "content": "To process a DA Form 31 in iPERMS, navigate to the Promotions module. Ensure all prerequisites are met. The Security Admin must verify the documentation before routing to the approval chain. If the worksheet is locked, revoke the signature, unlock the form, make the necessary edits, and route it back.",
+        "link": "https://ipps-a.army.mil/job-aids/da-form-31-processing-in-iperms"
+    },
+    {
+        "title": "Troubleshooting DD Form 214 Approvals in Transitions Module",
+        "content": "If a DD Form 214 is stuck in 'Pending Approval' in Transitions Module despite verbal approval, check the Approval Routing History. If the Rater node is skipped or stuck in a system loop, escalate the ticket to Tier 2. Do not attempt to manually force the workflow step.",
+        "link": "https://ipps-a.army.mil/job-aids/troubleshooting-dd-form-214-approvals-in-transitions-module"
+    },
+    {
+        "title": "Correcting DD Form 4 Effective Dates in DTMS",
+        "content": "The effective date on a DD Form 4 drives all downstream calculations in DTMS. If the Commander enters a future date by mistake, the transaction will sit in a 'Suspended' state until that date is reached.",
+        "link": "https://ipps-a.army.mil/job-aids/correcting-dd-form-4-effective-dates-in-dtms"
+    },
+    {
+        "title": "Updating Duty Status via DA Form 638 in IPPS-A Portal",
+        "content": "Processing a DA Form 638 will automatically change the member's duty status in IPPS-A Portal. The Senior Rater must verify the effective date to prevent accidental AWOL status generation or erroneous pay deductions.",
+        "link": "https://ipps-a.army.mil/job-aids/updating-duty-status-via-da-form-638-in-ipps-a-portal"
+    },
+    {
+        "title": "Handling DD Form 1561 Attachment Size Limits in iPERMS",
+        "content": "When attaching supporting documents to a DD Form 1561 in iPERMS, ensure the total file size does not exceed 5MB. If the file is too large, the HR Professional must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-dd-form-1561-attachment-size-limits-in-iperms"
+    },
+    {
+        "title": "Routing DD Form 1561 Across Major Commands in ATRRS",
+        "content": "If a DD Form 1561 needs to route to a HR Professional in a different Major Command within ATRRS, standard UIC routing will fail. You must use the 'Search by EmplID' function to explicitly add the external approver to the workflow chain.",
+        "link": "https://ipps-a.army.mil/job-aids/routing-dd-form-1561-across-major-commands-in-atrrs"
+    },
+    {
+        "title": "Handling DA Form 638 Attachment Size Limits in ATRRS",
+        "content": "When attaching supporting documents to a DA Form 638 in ATRRS, ensure the total file size does not exceed 5MB. If the file is too large, the Rater must compress the PDF or split it into multiple parts and name them sequentially.",
+        "link": "https://ipps-a.army.mil/job-aids/handling-da-form-638-attachment-size-limits-in-atrrs"
+    },
+    {
+        "title": "Restricted View Access for DA Form 31 in ATRRS",
+        "content": "Due to PII/PHI regulations, access to view a completed DA Form 31 in ATRRS is strictly limited. Only the member and the designated Security Admin with the 'Privacy' sub-role can open the document attachments.",
+        "link": "https://ipps-a.army.mil/job-aids/restricted-view-access-for-da-form-31-in-atrrs"
+    },
+    {
+        "title": "Reversing a Finalized DD Form 2058 in myPay",
+        "content": "Once a DD Form 2058 reaches 'Applied' status in myPay, it cannot be deleted. The Commander must submit a Revocation PAR to nullify the transaction. The revocation will reverse the financial or personnel impacts on the next system cycle.",
+        "link": "https://ipps-a.army.mil/job-aids/reversing-a-finalized-dd-form-2058-in-mypay"
+    },
+    {
+        "title": "Reversing a Finalized DD Form 93 in IPPS-A Portal",
+        "content": "Once a DD Form 93 reaches 'Applied' status in IPPS-A Portal, it cannot be deleted. The Approval Authority must submit a Revocation PAR to nullify the transaction. The revocation will reverse the financial or personnel impacts on the next system cycle.",
+        "link": "https://ipps-a.army.mil/job-aids/reversing-a-finalized-dd-form-93-in-ipps-a-portal"
+    },
+    {
+        "title": "Emergency Escalation for Transitions Module",
+        "content": "In the event of a critical system failure preventing the processing of NGB Form 22 in Transitions Module, the S1 Pool should initiate the downtime manual procedure. Submit a priority ticket to the AESD and process the action via paper copy until the system is restored.",
+        "link": "https://ipps-a.army.mil/job-aids/emergency-escalation-for-transitions-module"
+    },
+    {
+        "title": "Generating Retirement Strength Reports in DTMS",
+        "content": "To generate accurate strength rosters, the Senior Rater should run the Pre-Defined Query (PDQ) for Retirement in DTMS. Ensure that any pending DD Form 1561 actions are factored into your offline calculations, as the PDQ only pulls 'Applied' statuses.",
+        "link": "https://ipps-a.army.mil/job-aids/generating-retirement-strength-reports-in-dtms"
+    },
+    {
+        "title": "Reversing a Finalized DA Form 4187 in DTMS",
+        "content": "Once a DA Form 4187 reaches 'Applied' status in DTMS, it cannot be deleted. The Rater must submit a Revocation PAR to nullify the transaction. The revocation will reverse the financial or personnel impacts on the next system cycle.",
+        "link": "https://ipps-a.army.mil/job-aids/reversing-a-finalized-da-form-4187-in-dtms"
+    },
+    {
+        "title": "DA Form 3349 Processing in DTMS",
+        "content": "To process a DA Form 3349 in DTMS, navigate to the Talent Management module. Ensure all prerequisites are met. The Security Admin must verify the documentation before routing to the approval chain. If the worksheet is locked, revoke the signature, unlock the form, make the necessary edits, and route it back.",
+        "link": "https://ipps-a.army.mil/job-aids/da-form-3349-processing-in-dtms"
+    },
+    {
+        "title": "Resolving NGB Form 22 Validation Errors in Transitions Module",
+        "content": "When a NGB Form 22 throws a hard stop validation error in Transitions Module, the Senior Rater must ensure all mandatory fields (marked with an asterisk) are populated. Specifically, check that effective dates do not precede the member's entry date.",
+        "link": "https://ipps-a.army.mil/job-aids/resolving-ngb-form-22-validation-errors-in-transitions-module"
+    }
+]
